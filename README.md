@@ -2,7 +2,7 @@
 
 This project creates an AI-based music recommendation system with a dark-themed GUI. It connects to Spotify, creates playlists with songs you listen to, and suggests songs based on your selected mood.
 
-<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+<a href="https://nowpayments.io/donation/aliihjt"><img src="https://img.shields.io/badge/Donate_with-crypto-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Donate with crypto" height="35"></a>
 
 ## Features
 
